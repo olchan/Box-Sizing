@@ -5,7 +5,7 @@
 **기하 스케일 분리와 형태비 학습에 기반한 단안 CCTV 화물 치수 추정**
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/olchan/Box-Sizing/blob/main/03_sizing_MAIN_offline_test.ipynb)
-&nbsp;[📄 최종 보고서](캡스톤디자인_최종보고서_이찬.pdf)
+&nbsp;[📄 최종 보고서](캡스톤디자인_최종보고서.pdf)
 
 </div>
 
@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/6b83b3b6-b371-4793-bb71-3a92f14f7629
 | | 결과 |
 |---|---|
 | **치수 오차 (test)** | **1.75 cm (8.9%)**, 95% CI [1.58, 1.93] |
-| 비교: OVMono3D-LIFT | 원본 8.68 cm · 레일 보정 6.81 cm · 레일 + 현장 데이터 fine tuning 3.44 cm |
+| 비교: OVMono3D-LIFT | 원본 8.68 cm · 레일 보정 6.81 cm · 레일 + 학습 데이터(train) fine tuning 3.44 cm |
 | **온라인 처리** | 상자가 ROI 중간을 지나는 순간(등장 후 중앙값 3.7초) 측정, test 오차 1.80 cm |
 | **런타임 (A100)** | 상자당 치수 추정 약 0.19초 · 전체 파이프라인 영상 길이의 0.26배 (고정 카메라) |
 | **트럭 적재 최적화** | 적재 밀도 58.0% → **66.1%** (+8.0%p), 같은 상자를 약 14% 작은 공간에 적재 |
@@ -241,8 +241,7 @@ https://github.com/user-attachments/assets/6b83b3b6-b371-4793-bb71-3a92f14f7629
 ├── 05_sizing_failure_analysis.ipynb       # 실패 분석: 가림 · 형태 · 실제 영상 사례
 ├── 06_sizing_online_realtime.ipynb        # 온라인 처리
 ├── 07_binpacking.ipynb                    # 트럭 적재 최적화 (3D bin packing)
-├── 캡스톤디자인_최종보고서_이찬.pdf         # 최종 보고서 (PDF, 브라우저에서 바로 보기)
-├── 캡스톤디자인_최종보고서_이찬.docx        # 최종 보고서 (Word 원본)
+├── 캡스톤디자인_최종보고서.pdf             # 최종 보고서 (PDF)
 ├── assets/                                # README 그림
 ├── requirements.txt
 ├── LICENSE
